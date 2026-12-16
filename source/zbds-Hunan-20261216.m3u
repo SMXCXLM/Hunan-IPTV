@@ -1,0 +1,1227 @@
+#EXTM3U x-tvg-url="https://zbds.bnxf.site/t.xml.gz"
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/mzsn.png" category="未命名1" group-title="【必看】免责声明",公众号[湘人安防科技]
+https://iptv.bnxf.site/vid-img/mzsm.mp4$【必看】免责声明
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1
+http://175.10.172.255:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://110.53.235.13:19901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://175.0.78.18:9999/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://124.228.160.176:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://110.53.218.182:9002/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://119.39.9.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://175.9.33.31:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2
+http://175.10.172.255:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2财经
+http://110.53.235.13:19901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2财经
+http://124.228.160.176:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2财经
+http://175.9.33.31:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2财经
+http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2
+http://175.0.78.18:9999/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2财经
+http://110.53.218.182:9002/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://110.53.235.13:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://175.10.172.255:9901/tsfile/live/0003_2.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://110.53.218.182:9002/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://124.228.160.176:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://175.9.33.31:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3
+http://175.0.78.18:9999/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名1" group-title="🦋央视频道",CCTV4
+http://124.228.160.176:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名1" group-title="🦋央视频道",CCTV4
+http://175.9.33.31:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名1" group-title="🦋央视频道",CCTV4
+http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名1" group-title="🦋央视频道",CCTV4
+http://110.53.218.182:9002/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名1" group-title="🦋央视频道",CCTV4
+http://175.10.172.255:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名1" group-title="🦋央视频道",CCTV4
+http://175.0.78.18:9999/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5体育
+http://110.53.218.182:9002/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5
+http://175.10.172.255:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5体育
+http://119.39.9.8:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名1" group-title="🦋央视频道",CCTV5+体育赛事
+http://175.9.33.31:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名1" group-title="🦋央视频道",CCTV5+
+http://110.53.235.13:19901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5体育
+http://124.228.160.176:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5体育
+http://175.9.33.31:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名1" group-title="🦋央视频道",CCTV5+体育赛事
+http://175.0.78.18:9999/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名1" group-title="🦋央视频道",CCTV5+
+http://175.10.172.255:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名1" group-title="🦋央视频道",CCTV5+体育赛事
+http://124.228.160.176:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5
+http://175.0.78.18:9999/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名1" group-title="🦋央视频道",CCTV6电影
+http://124.228.160.176:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名1" group-title="🦋央视频道",CCTV6电影
+http://110.53.218.182:9002/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名1" group-title="🦋央视频道",CCTV6
+http://175.0.78.18:9999/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名1" group-title="🦋央视频道",CCTV6
+http://175.10.172.255:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名1" group-title="🦋央视频道",CCTV6电影
+http://175.9.33.31:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://175.0.78.18:9999/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://110.53.218.182:9002/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://175.9.33.31:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://175.10.172.255:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://124.228.160.176:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://119.39.9.8:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://175.0.78.18:9999/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8
+http://175.10.172.255:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://175.9.33.31:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://119.39.9.8:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://110.53.218.182:9002/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://110.53.235.13:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://124.228.160.176:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9纪录
+http://175.9.33.31:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9纪录
+http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9纪录
+http://124.228.160.176:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9纪录
+http://175.0.78.18:9999/tsfile/live/0005_2.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9纪录
+http://110.53.218.182:9002/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9
+http://175.10.172.255:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10科教
+http://119.39.9.8:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10科教
+http://110.53.218.182:9002/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10
+http://175.0.78.18:9999/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10科教
+http://124.228.160.176:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10科教
+http://175.9.33.31:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10
+http://175.10.172.255:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名1" group-title="🦋央视频道",CCTV11戏曲
+http://175.0.78.18:9999/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名1" group-title="🦋央视频道",CCTV11戏曲
+http://110.53.218.182:9002/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名1" group-title="🦋央视频道",CCTV11戏曲
+http://119.39.9.8:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名1" group-title="🦋央视频道",CCTV11戏曲
+http://124.228.160.176:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名1" group-title="🦋央视频道",CCTV11
+http://175.10.172.255:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名1" group-title="🦋央视频道",CCTV12社会与法
+http://110.53.218.182:9002/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名1" group-title="🦋央视频道",CCTV12社会与法
+http://175.9.33.31:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名1" group-title="🦋央视频道",CCTV12社会与法
+http://175.0.78.18:9999/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名1" group-title="🦋央视频道",CCTV12社会与法
+http://124.228.160.176:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名1" group-title="🦋央视频道",CCTV12
+http://175.10.172.255:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13新闻
+http://110.53.218.182:9002/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13新闻
+http://175.0.78.18:9999/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13新闻
+http://124.228.160.176:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13新闻
+http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13新闻
+http://110.53.235.13:19901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13
+http://175.10.172.255:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名1" group-title="🦋央视频道",CCTV13新闻
+http://175.9.33.31:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14少儿
+http://124.228.160.176:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14少儿
+http://119.39.9.8:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14少儿
+http://175.9.33.31:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14少儿
+http://175.0.78.18:9999/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14
+http://175.10.172.255:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14少儿
+http://110.53.218.182:9002/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15音乐
+http://175.9.33.31:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15音乐
+http://124.228.160.176:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15音乐
+http://110.53.218.182:9002/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15
+http://175.10.172.255:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15音乐
+http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15音乐
+http://175.0.78.18:9999/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV17.png" category="未命名1" group-title="🦋央视频道",CCTV17
+http://175.0.78.18:9999/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名1" group-title="🦋央视频道",CCTV1综合
+http://113.241.133.180:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名1" group-title="🦋央视频道",CCTV2财经
+http://113.241.133.180:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名1" group-title="🦋央视频道",CCTV3综艺
+http://113.241.133.180:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名1" group-title="🦋央视频道",CCTV5体育
+http://113.241.133.180:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名1" group-title="🦋央视频道",CCTV5+体育赛事
+http://113.241.133.180:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名1" group-title="🦋央视频道",CCTV6电影
+http://113.241.133.180:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名1" group-title="🦋央视频道",CCTV7
+http://113.241.133.180:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名1" group-title="🦋央视频道",CCTV8电视剧
+http://113.241.133.180:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名1" group-title="🦋央视频道",CCTV9纪录
+http://113.241.133.180:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名1" group-title="🦋央视频道",CCTV10科教
+http://113.241.133.180:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名1" group-title="🦋央视频道",CCTV11戏曲
+http://113.241.133.180:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名1" group-title="🦋央视频道",CCTV12社会与法
+http://113.241.133.180:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名1" group-title="🦋央视频道",CCTV14少儿
+http://113.241.133.180:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名1" group-title="🦋央视频道",CCTV15音乐
+http://113.241.133.180:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东南卫视.png" category="未命名1" group-title="🦋卫视频道",东南卫视
+http://175.9.33.31:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="上海" tvg-logo="https://zbds.bnxf.site/data/icon/上海外语.png" category="未命名1" group-title="🦋卫视频道",上海
+http://113.241.133.180:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://113.241.133.180:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://113.241.133.180:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://113.241.133.180:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://113.241.133.180:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名1" group-title="🦋卫视频道",深圳卫视
+http://113.241.133.180:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东南卫视.png" category="未命名1" group-title="🦋卫视频道",东南卫视
+http://110.53.218.182:9002/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东南卫视.png" category="未命名1" group-title="🦋卫视频道",东南卫视
+http://124.228.160.176:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东南卫视.png" category="未命名1" group-title="🦋卫视频道",东南卫视
+http://175.0.78.18:9999/tsfile/live/1138_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名1" group-title="🦋卫视频道",东方卫视
+http://110.53.218.182:9002/tsfile/live/0107_2.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名1" group-title="🦋卫视频道",东方卫视
+http://124.228.160.176:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名1" group-title="🦋卫视频道",东方卫视
+http://110.53.235.13:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名1" group-title="🦋卫视频道",东方卫视
+http://175.9.33.31:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名1" group-title="🦋卫视频道",东方卫视
+http://175.10.172.255:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" category="未命名1" group-title="🦋卫视频道",云南卫视
+http://119.39.9.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" category="未命名1" group-title="🦋卫视频道",云南卫视
+http://110.53.218.182:9002/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://zbds.bnxf.site/data/icon/内蒙古卫视.png" category="未命名1" group-title="🦋卫视频道",内蒙古卫视
+http://175.10.172.255:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/凤凰卫视中文.png" category="未命名1" group-title="🦋卫视频道",凤凰卫视
+http://175.0.78.18:9999/tsfile/live/0108_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://110.53.218.182:9002/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://175.9.33.31:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://124.228.160.176:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://119.39.9.8:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://110.53.235.13:19901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://175.0.78.18:9999/tsfile/live/1135_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名1" group-title="🦋卫视频道",北京卫视
+http://175.10.172.255:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名1" group-title="🦋卫视频道",吉林卫视
+http://175.0.78.18:9999/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名1" group-title="🦋卫视频道",吉林卫视
+http://110.53.218.182:9002/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名1" group-title="🦋卫视频道",吉林卫视
+http://119.39.9.8:9901/tsfile/live/0116_2.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名1" group-title="🦋卫视频道",吉林卫视
+http://119.39.9.8:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名1" group-title="🦋卫视频道",四川卫视
+http://110.53.218.182:9002/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名1" group-title="🦋卫视频道",四川卫视
+http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名1" group-title="🦋卫视频道",四川卫视
+http://175.9.33.31:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名1" group-title="🦋卫视频道",四川卫视
+http://175.10.172.255:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名1" group-title="🦋卫视频道",天津卫视
+http://110.53.218.182:9002/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名1" group-title="🦋卫视频道",天津卫视
+http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名1" group-title="🦋卫视频道",天津卫视
+http://175.10.172.255:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/宁夏卫视.png" category="未命名1" group-title="🦋卫视频道",宁夏卫视
+http://175.0.78.18:9999/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/宁夏卫视.png" category="未命名1" group-title="🦋卫视频道",宁夏卫视
+http://110.53.218.182:9002/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://119.39.9.8:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://110.53.218.182:9002/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://175.0.78.18:9999/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://175.9.33.31:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://124.228.160.176:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名1" group-title="🦋卫视频道",安徽卫视
+http://175.10.172.255:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名1" group-title="🦋卫视频道",山东卫视
+http://110.53.218.182:9002/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名1" group-title="🦋卫视频道",山东卫视
+http://119.39.9.8:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名1" group-title="🦋卫视频道",山东卫视
+http://175.0.78.18:9999/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名1" group-title="🦋卫视频道",山东卫视
+http://175.10.172.255:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" category="未命名1" group-title="🦋卫视频道",山西卫视
+http://175.0.78.18:9999/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" category="未命名1" group-title="🦋卫视频道",山西卫视
+http://175.10.172.255:9901/tsfile/live/0118_2.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" category="未命名1" group-title="🦋卫视频道",山西卫视
+http://110.53.218.182:9002/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" category="未命名1" group-title="🦋卫视频道",山西卫视
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名1" group-title="🦋卫视频道",广东卫视
+http://110.53.218.182:9002/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名1" group-title="🦋卫视频道",广东卫视
+http://110.53.235.13:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名1" group-title="🦋卫视频道",广东卫视
+http://175.0.78.18:9999/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名1" group-title="🦋卫视频道",广东卫视
+http://124.228.160.176:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名1" group-title="🦋卫视频道",广东卫视
+http://175.10.172.255:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" category="未命名1" group-title="🦋卫视频道",广西卫视
+http://110.53.218.182:9002/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" category="未命名1" group-title="🦋卫视频道",广西卫视
+http://119.39.9.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" category="未命名1" group-title="🦋卫视频道",广西卫视
+http://175.10.172.255:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/新疆卫视.png" category="未命名1" group-title="🦋卫视频道",新疆卫视
+http://175.0.78.18:9999/tsfile/live/1117_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名1" group-title="🦋卫视频道",江苏卫视
+http://175.9.33.31:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名1" group-title="🦋卫视频道",江苏卫视
+http://119.39.9.8:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名1" group-title="🦋卫视频道",江苏卫视
+http://110.53.218.182:9002/tsfile/live/0127_2.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名1" group-title="🦋卫视频道",江苏卫视
+http://124.228.160.176:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名1" group-title="🦋卫视频道",江苏卫视
+http://175.0.78.18:9999/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名1" group-title="🦋卫视频道",江苏卫视
+http://175.10.172.255:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://110.53.235.13:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://124.228.160.176:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://110.53.218.182:9002/tsfile/live/0138_2.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://175.9.33.31:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名1" group-title="🦋卫视频道",江西卫视
+http://175.10.172.255:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名1" group-title="🦋卫视频道",河北卫视
+http://119.39.9.8:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名1" group-title="🦋卫视频道",河北卫视
+http://110.53.218.182:9002/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名1" group-title="🦋卫视频道",河北卫视
+http://175.10.172.255:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河南卫视.png" category="未命名1" group-title="🦋卫视频道",河南卫视
+http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河南卫视.png" category="未命名1" group-title="🦋卫视频道",河南卫视
+http://175.0.78.18:9999/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://175.9.33.31:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://110.53.235.13:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://119.39.9.8:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://110.53.218.182:9002/tsfile/live/0124_2.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://124.228.160.176:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://175.0.78.18:9999/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名1" group-title="🦋卫视频道",浙江卫视
+http://175.10.172.255:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/海南卫视.png" category="未命名1" group-title="🦋卫视频道",海南卫视
+http://175.0.78.18:9999/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名1" group-title="🦋卫视频道",深圳卫视
+http://110.53.235.13:19901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名1" group-title="🦋卫视频道",深圳卫视
+http://124.228.160.176:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名1" group-title="🦋卫视频道",深圳卫视
+http://175.9.33.31:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名1" group-title="🦋卫视频道",深圳卫视
+http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名1" group-title="🦋卫视频道",深圳卫视
+http://175.10.172.255:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名1" group-title="🦋卫视频道",湖北卫视
+http://110.53.218.182:9002/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名1" group-title="🦋卫视频道",湖北卫视
+http://119.39.9.8:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名1" group-title="🦋卫视频道",湖北卫视
+http://175.10.172.255:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名1" group-title="🦋卫视频道",湖南卫视
+http://124.228.160.176:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名1" group-title="🦋卫视频道",湖南卫视
+http://119.39.9.8:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名1" group-title="🦋卫视频道",湖南卫视
+http://175.9.33.31:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名1" group-title="🦋卫视频道",湖南卫视
+http://110.53.235.13:19901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名1" group-title="🦋卫视频道",湖南卫视
+http://175.0.78.18:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名1" group-title="🦋卫视频道",湖南卫视
+http://175.10.172.255:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://zbds.bnxf.site/data/icon/甘肃卫视.png" category="未命名1" group-title="🦋卫视频道",甘肃卫视
+http://175.0.78.18:9999/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://zbds.bnxf.site/data/icon/甘肃卫视.png" category="未命名1" group-title="🦋卫视频道",甘肃卫视
+http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/西藏卫视.png" category="未命名1" group-title="🦋卫视频道",西藏卫视
+http://175.0.78.18:9999/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://zbds.bnxf.site/data/icon/贵州卫视.png" category="未命名1" group-title="🦋卫视频道",贵州卫视
+http://110.53.218.182:9002/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://zbds.bnxf.site/data/icon/贵州卫视.png" category="未命名1" group-title="🦋卫视频道",贵州卫视
+http://119.39.9.8:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名1" group-title="🦋卫视频道",辽宁卫视
+http://110.53.218.182:9002/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名1" group-title="🦋卫视频道",辽宁卫视
+http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名1" group-title="🦋卫视频道",辽宁卫视
+http://175.9.33.31:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名1" group-title="🦋卫视频道",辽宁卫视
+http://175.0.78.18:9999/tsfile/live/1137_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名1" group-title="🦋卫视频道",辽宁卫视
+http://175.10.172.255:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名1" group-title="🦋卫视频道",重庆卫视
+http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名1" group-title="🦋卫视频道",重庆卫视
+http://110.53.218.182:9002/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名1" group-title="🦋卫视频道",重庆卫视
+http://175.0.78.18:9999/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名1" group-title="🦋卫视频道",重庆卫视
+http://175.10.172.255:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" category="未命名1" group-title="🦋卫视频道",陕西卫视
+http://119.39.9.8:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" category="未命名1" group-title="🦋卫视频道",陕西卫视
+http://175.0.78.18:9999/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" category="未命名1" group-title="🦋卫视频道",陕西卫视
+http://110.53.218.182:9002/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://zbds.bnxf.site/data/icon/青海卫视.png" category="未命名1" group-title="🦋卫视频道",青海卫视
+http://110.53.218.182:9002/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://zbds.bnxf.site/data/icon/青海卫视.png" category="未命名1" group-title="🦋卫视频道",青海卫视
+http://175.10.172.255:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名1" group-title="🦋卫视频道",黑龙江卫视
+http://119.39.9.8:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名1" group-title="🦋卫视频道",黑龙江卫视
+http://110.53.218.182:9002/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名1" group-title="🦋卫视频道",黑龙江卫视
+http://175.0.78.18:9999/tsfile/live/1136_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名1" group-title="🦋卫视频道",黑龙江卫视
+http://175.10.172.255:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" category="未命名1" group-title="🦋卫视频道",云南卫视
+http://175.10.172.255:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://zbds.bnxf.site/data/icon/CHC动作电影.png" category="未命名1" group-title="🦋其他频道",CHC动作电影
+http://175.0.78.18:9999/tsfile/live/1098_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://zbds.bnxf.site/data/icon/CHC家庭影院.png" category="未命名1" group-title="🦋其他频道",CHC家庭影院
+http://175.0.78.18:9999/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",书法频道
+http://175.0.78.18:9999/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://zbds.bnxf.site/data/icon/优漫卡通.png" category="未命名1" group-title="🦋其他频道",优漫卡通
+http://175.0.78.18:9999/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" tvg-logo="https://zbds.bnxf.site/data/icon/体育赛事.png" category="未命名1" group-title="🦋其他频道",CCTV5+体育赛事
+http://175.0.78.18:9999/tsfile/live/1112_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/先锋乒羽.png" category="未命名1" group-title="🦋其他频道",先锋乒羽
+http://175.0.78.18:9999/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="全纪实" tvg-logo="https://zbds.bnxf.site/data/icon/全纪实.png" category="未命名1" group-title="🦋其他频道",全纪实
+http://110.53.235.13:19901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",凤凰咨讯
+http://175.0.78.18:9999/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",南县新闻
+http://110.53.235.13:19901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷动画.png" category="未命名1" group-title="🦋其他频道",卡酷动画
+http://175.10.172.255:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷少儿.png" category="未命名1" group-title="🦋其他频道",卡酷少儿
+http://175.0.78.18:9999/tsfile/live/1125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷少儿.png" category="未命名1" group-title="🦋其他频道",卡酷少儿
+http://110.53.218.182:9002/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/古装剧场.png" category="未命名1" group-title="🦋其他频道",古装剧场
+http://175.0.78.18:9999/tsfile/live/1110_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://zbds.bnxf.site/data/icon/四海钓鱼.png" category="未命名1" group-title="🦋其他频道",四海钓鱼
+http://175.0.78.18:9999/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://zbds.bnxf.site/data/icon/快乐垂钓.png" category="未命名1" group-title="🦋其他频道",快乐垂钓
+http://175.0.78.18:9999/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/快乐购.png" category="未命名1" group-title="🦋其他频道",快乐购
+http://175.10.172.255:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/IPTV抗战剧场.png" category="未命名1" group-title="🦋其他频道",抗战剧场
+http://175.0.78.18:9999/tsfile/live/1109_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" category="未命名1" group-title="🦋其他频道",湖南公共
+http://124.228.160.176:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" category="未命名1" group-title="🦋其他频道",湖南公共
+http://119.39.9.8:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" category="未命名1" group-title="🦋其他频道",湖南公共HD
+http://175.0.78.18:9999/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" category="未命名1" group-title="🦋其他频道",湖南公共
+http://175.10.172.255:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南国际" tvg-logo="https://zbds.bnxf.site/data/icon/湖南国际.png" category="未命名1" group-title="🦋其他频道",湖南国际
+http://175.0.78.18:9999/tsfile/live/1134_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名1" group-title="🦋其他频道",湖南娱乐
+http://175.0.78.18:9999/tsfile/live/1101_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" category="未命名1" group-title="🦋其他频道",湖南公共
+http://113.241.133.180:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南国际" tvg-logo="https://zbds.bnxf.site/data/icon/湖南国际.png" category="未命名1" group-title="🦋其他频道",湖南国际
+http://113.241.133.180:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名1" group-title="🦋其他频道",湖南娱乐
+http://113.241.133.180:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电影.png" category="未命名1" group-title="🦋其他频道",湖南电影
+http://113.241.133.180:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名1" group-title="🦋其他频道",湖南经视
+http://113.241.133.180:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市
+http://113.241.133.180:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名1" group-title="🦋其他频道",金鹰卡通
+http://113.241.133.180:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰纪实.png" category="未命名1" group-title="🦋其他频道",金鹰纪实
+http://113.241.133.180:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名1" group-title="🦋其他频道",湖南娱乐
+http://175.10.172.255:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",湖南导视
+http://175.10.172.255:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南教育.png" category="未命名1" group-title="🦋其他频道",湖南教育
+http://110.53.235.13:19901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南教育.png" category="未命名1" group-title="🦋其他频道",湖南教育HD
+http://175.0.78.18:9999/tsfile/live/1099_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电影.png" category="未命名1" group-title="🦋其他频道",湖南电影
+http://124.228.160.176:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电影.png" category="未命名1" group-title="🦋其他频道",湖南电影
+http://175.0.78.18:9999/tsfile/live/1104_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名1" group-title="🦋其他频道",湖南电视剧
+http://175.9.33.31:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名1" group-title="🦋其他频道",湖南电视剧
+http://175.0.78.18:9999/tsfile/live/1120_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名1" group-title="🦋其他频道",湖南电视剧
+http://175.10.172.255:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名1" group-title="🦋其他频道",湖南经视
+http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名1" group-title="🦋其他频道",湖南经视
+http://124.228.160.176:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名1" group-title="🦋其他频道",湖南经视
+http://175.9.33.31:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名1" group-title="🦋其他频道",湖南经视
+http://175.0.78.18:9999/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名1" group-title="🦋其他频道",湖南经视
+http://175.10.172.255:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市
+http://175.9.33.31:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市
+http://124.228.160.176:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市
+http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市
+http://110.53.218.182:9002/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市HD
+http://175.0.78.18:9999/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名1" group-title="🦋其他频道",湖南都市
+http://175.10.172.255:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",潇湘电影
+http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",潇湘电影
+http://175.10.172.255:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名1" group-title="🦋其他频道",益阳公共
+http://175.0.78.18:9999/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/网络棋牌.png" category="未命名1" group-title="🦋其他频道",网络棋牌
+http://175.0.78.18:9999/tsfile/live/1142_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/芒果互娱.png" category="未命名1" group-title="🦋其他频道",芒果互娱
+http://175.0.78.18:9999/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/茶频道.png" category="未命名1" group-title="🦋其他频道",茶频道HD
+http://175.0.78.18:9999/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/车迷.png" category="未命名1" group-title="🦋其他频道",车迷频道HD
+http://175.0.78.18:9999/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/重温经典.png" category="未命名1" group-title="🦋其他频道",重温经典
+http://110.53.235.13:19901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名1" group-title="🦋其他频道",金鹰卡通
+http://124.228.160.176:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名1" group-title="🦋其他频道",金鹰卡通
+http://175.0.78.18:9999/tsfile/live/1108_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名1" group-title="🦋其他频道",金鹰卡通
+http://175.10.172.255:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰纪实.png" category="未命名1" group-title="🦋其他频道",金鹰纪实
+http://175.0.78.18:9999/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰纪实.png" category="未命名1" group-title="🦋其他频道",金鹰纪实
+http://175.10.172.255:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/长沙女性.png" category="未命名1" group-title="🦋其他频道",长沙女性
+http://175.0.78.18:9999/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="长沙影视" tvg-logo="https://zbds.bnxf.site/data/icon/长沙影视.png" category="未命名1" group-title="🦋其他频道",长沙影视
+http://175.0.78.18:9999/tsfile/live/1113_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="长沙政法" tvg-logo="https://zbds.bnxf.site/data/icon/长沙政法.png" category="未命名1" group-title="🦋其他频道",长沙政法
+http://175.0.78.18:9999/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/长沙新闻.png" category="未命名1" group-title="🦋其他频道",长沙新闻HD
+http://175.0.78.18:9999/tsfile/live/1106_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/DOX院线.png" category="未命名1" group-title="🦋其他频道",院线
+http://175.0.78.18:9999/tsfile/live/1102_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/戏曲.png" category="未命名1" group-title="🦋其他频道",﻿IPTV戏曲
+http://175.0.78.18:9999/tsfile/live/1118_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名2" group-title="🦋央视频道",CCTV1综合
+http://36.158.75.249:8088/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名2" group-title="🦋央视频道",CCTV1
+http://175.10.171.199:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名2" group-title="🦋央视频道",CCTV1综合
+http://111.8.224.6:9999/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" category="未命名2" group-title="🦋央视频道",CCTV1综合
+http://111.8.242.104:8088/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名2" group-title="🦋央视频道",CCTV2
+http://175.10.171.199:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名2" group-title="🦋央视频道",CCTV2财经
+http://111.8.224.6:9999/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名2" group-title="🦋央视频道",CCTV2财经
+http://36.158.75.249:8088/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" category="未命名2" group-title="🦋央视频道",CCTV2财经
+http://111.8.242.104:8088/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名2" group-title="🦋央视频道",CCTV3综艺
+http://111.8.242.104:8088/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名2" group-title="🦋央视频道",CCTV3综艺
+http://36.158.75.249:8088/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名2" group-title="🦋央视频道",CCTV3综艺
+http://175.10.171.199:9901/tsfile/live/0003_2.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" category="未命名2" group-title="🦋央视频道",CCTV3综艺
+http://111.8.224.6:9999/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名2" group-title="🦋央视频道",CCTV4
+http://111.8.224.6:9999/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名2" group-title="🦋央视频道",CCTV4
+http://36.158.75.249:8088/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名2" group-title="🦋央视频道",CCTV4
+http://111.8.242.104:8088/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" category="未命名2" group-title="🦋央视频道",CCTV4
+http://175.10.171.199:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名2" group-title="🦋央视频道",CCTV5+体育赛事
+http://36.158.75.249:8088/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名2" group-title="🦋央视频道",CCTV5体育
+http://36.158.75.249:8088/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名2" group-title="🦋央视频道",CCTV5+
+http://111.8.224.6:9999/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名2" group-title="🦋央视频道",CCTV5体育
+http://111.8.242.104:8088/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名2" group-title="🦋央视频道",CCTV5体育
+http://111.8.224.6:9999/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名2" group-title="🦋央视频道",CCTV5+
+http://111.8.242.104:8088/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" category="未命名2" group-title="🦋央视频道",CCTV5+
+http://175.10.171.199:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" category="未命名2" group-title="🦋央视频道",CCTV5
+http://175.10.171.199:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名2" group-title="🦋央视频道",CCTV6电影
+http://111.8.242.104:8088/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名2" group-title="🦋央视频道",CCTV6
+http://175.10.171.199:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名2" group-title="🦋央视频道",CCTV6电影
+http://111.8.224.6:9999/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV6电影" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV6.png" category="未命名2" group-title="🦋央视频道",CCTV6电影
+http://36.158.75.249:8088/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名2" group-title="🦋央视频道",CCTV7
+http://175.10.171.199:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名2" group-title="🦋央视频道",CCTV7
+http://36.158.75.249:8088/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名2" group-title="🦋央视频道",CCTV7
+http://111.8.242.104:8088/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" category="未命名2" group-title="🦋央视频道",CCTV7
+http://111.8.224.6:9999/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名2" group-title="🦋央视频道",CCTV8电视剧
+http://111.8.242.104:8088/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名2" group-title="🦋央视频道",CCTV8电视剧
+http://111.8.224.6:9999/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名2" group-title="🦋央视频道",CCTV8
+http://175.10.171.199:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" category="未命名2" group-title="🦋央视频道",CCTV8电视剧
+http://36.158.75.249:8088/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名2" group-title="🦋央视频道",CCTV9纪录
+http://111.8.224.6:9999/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名2" group-title="🦋央视频道",CCTV9
+http://175.10.171.199:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名2" group-title="🦋央视频道",CCTV9纪录
+http://111.8.242.104:8088/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" category="未命名2" group-title="🦋央视频道",CCTV9纪录
+http://36.158.75.249:8088/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名2" group-title="🦋央视频道",CCTV10
+http://175.10.171.199:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名2" group-title="🦋央视频道",CCTV10科教
+http://111.8.224.6:9999/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名2" group-title="🦋央视频道",CCTV10科教
+http://111.8.242.104:8088/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" category="未命名2" group-title="🦋央视频道",CCTV10科教
+http://36.158.75.249:8088/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名2" group-title="🦋央视频道",CCTV11戏曲
+http://111.8.242.104:8088/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名2" group-title="🦋央视频道",CCTV11
+http://175.10.171.199:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名2" group-title="🦋央视频道",CCTV11戏曲
+http://36.158.75.249:8088/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" category="未命名2" group-title="🦋央视频道",CCTV11戏曲
+http://111.8.224.6:9999/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名2" group-title="🦋央视频道",CCTV12社会与法
+http://111.8.242.104:8088/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名2" group-title="🦋央视频道",CCTV12
+http://175.10.171.199:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名2" group-title="🦋央视频道",CCTV12社会与法
+http://111.8.224.6:9999/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV12社会与法" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV12.png" category="未命名2" group-title="🦋央视频道",CCTV12社会与法
+http://36.158.75.249:8088/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名2" group-title="🦋央视频道",CCTV13新闻
+http://111.8.224.6:9999/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名2" group-title="🦋央视频道",CCTV13新闻
+http://36.158.75.249:8088/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名2" group-title="🦋央视频道",CCTV13新闻
+http://111.8.242.104:8088/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" category="未命名2" group-title="🦋央视频道",CCTV13
+http://175.10.171.199:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名2" group-title="🦋央视频道",CCTV14少儿
+http://111.8.224.6:9999/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名2" group-title="🦋央视频道",CCTV14
+http://175.10.171.199:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名2" group-title="🦋央视频道",CCTV14少儿
+http://36.158.75.249:8088/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" category="未命名2" group-title="🦋央视频道",CCTV14少儿
+http://111.8.242.104:8088/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名2" group-title="🦋央视频道",CCTV15音乐
+http://36.158.75.249:8088/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名2" group-title="🦋央视频道",CCTV15
+http://175.10.171.199:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名2" group-title="🦋央视频道",CCTV15音乐
+http://111.8.224.6:9999/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" category="未命名2" group-title="🦋央视频道",CCTV15音乐
+http://111.8.242.104:8088/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV16奥林匹克" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV16.png" category="未命名2" group-title="🦋央视频道",CCTV16奥林匹克
+http://111.8.242.104:8088/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV17.png" category="未命名2" group-title="🦋央视频道",CCTV17
+http://36.158.75.249:8088/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV17.png" category="未命名2" group-title="🦋央视频道",CCTV17
+http://111.8.224.6:9999/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV17.png" category="未命名2" group-title="🦋央视频道",CCTV17
+http://111.8.242.104:8088/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://zbds.bnxf.site/data/icon/CETV1.png" category="未命名2" group-title="🦋央视频道",CETV1
+http://111.8.224.6:9999/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://zbds.bnxf.site/data/icon/CETV1.png" category="未命名2" group-title="🦋央视频道",CETV1
+http://111.8.242.104:8088/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://zbds.bnxf.site/data/icon/CETV4.png" category="未命名2" group-title="🦋央视频道",CETV4
+http://111.8.224.6:9999/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0$🦋央视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名2" group-title="🦋卫视频道",东方卫视
+http://36.158.75.249:8088/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名2" group-title="🦋卫视频道",东方卫视
+http://111.8.224.6:9999/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名2" group-title="🦋卫视频道",东方卫视
+http://111.8.242.104:8088/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" category="未命名2" group-title="🦋卫视频道",东方卫视
+http://175.10.171.199:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" category="未命名2" group-title="🦋卫视频道",云南卫视
+http://111.8.224.6:9999/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" category="未命名2" group-title="🦋卫视频道",云南卫视
+http://111.8.242.104:8088/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://zbds.bnxf.site/data/icon/兵团卫视.png" category="未命名2" group-title="🦋卫视频道",兵团卫视
+http://36.158.75.249:8088/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://zbds.bnxf.site/data/icon/兵团卫视.png" category="未命名2" group-title="🦋卫视频道",兵团卫视
+http://111.8.224.6:9999/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://zbds.bnxf.site/data/icon/内蒙古卫视.png" category="未命名2" group-title="🦋卫视频道",内蒙古卫视
+http://111.8.224.6:9999/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://zbds.bnxf.site/data/icon/内蒙古卫视.png" category="未命名2" group-title="🦋卫视频道",内蒙古卫视
+http://111.8.242.104:8088/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://zbds.bnxf.site/data/icon/内蒙古卫视.png" category="未命名2" group-title="🦋卫视频道",内蒙古卫视
+http://36.158.75.249:8088/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://zbds.bnxf.site/data/icon/内蒙古卫视.png" category="未命名2" group-title="🦋卫视频道",内蒙古卫视
+http://175.10.171.199:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名2" group-title="🦋卫视频道",北京卫视
+http://111.8.242.104:8088/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名2" group-title="🦋卫视频道",北京卫视
+http://111.8.224.6:9999/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名2" group-title="🦋卫视频道",北京卫视
+http://36.158.75.249:8088/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" category="未命名2" group-title="🦋卫视频道",北京卫视
+http://175.10.171.199:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名2" group-title="🦋卫视频道",吉林卫视
+http://111.8.242.104:8088/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名2" group-title="🦋卫视频道",吉林卫视
+http://111.8.224.6:9999/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" category="未命名2" group-title="🦋卫视频道",吉林卫视
+http://36.158.75.249:8088/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名2" group-title="🦋卫视频道",四川卫视
+http://111.8.242.104:8088/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名2" group-title="🦋卫视频道",四川卫视
+http://111.8.224.6:9999/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名2" group-title="🦋卫视频道",四川卫视
+http://36.158.75.249:8088/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" category="未命名2" group-title="🦋卫视频道",四川卫视
+http://175.10.171.199:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名2" group-title="🦋卫视频道",天津卫视
+http://111.8.224.6:9999/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名2" group-title="🦋卫视频道",天津卫视
+http://111.8.242.104:8088/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名2" group-title="🦋卫视频道",天津卫视
+http://36.158.75.249:8088/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" category="未命名2" group-title="🦋卫视频道",天津卫视
+http://175.10.171.199:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/宁夏卫视.png" category="未命名2" group-title="🦋卫视频道",宁夏卫视
+http://36.158.75.249:8088/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/宁夏卫视.png" category="未命名2" group-title="🦋卫视频道",宁夏卫视
+http://111.8.224.6:9999/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名2" group-title="🦋卫视频道",安徽卫视
+http://36.158.75.249:8088/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名2" group-title="🦋卫视频道",安徽卫视
+http://111.8.224.6:9999/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名2" group-title="🦋卫视频道",安徽卫视
+http://111.8.242.104:8088/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" category="未命名2" group-title="🦋卫视频道",安徽卫视
+http://175.10.171.199:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名2" group-title="🦋卫视频道",山东卫视
+http://111.8.242.104:8088/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名2" group-title="🦋卫视频道",山东卫视
+http://36.158.75.249:8088/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名2" group-title="🦋卫视频道",山东卫视
+http://111.8.224.6:9999/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" category="未命名2" group-title="🦋卫视频道",山东卫视
+http://175.10.171.199:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" category="未命名2" group-title="🦋卫视频道",山西卫视
+http://111.8.242.104:8088/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" category="未命名2" group-title="🦋卫视频道",山西卫视
+http://175.10.171.199:9901/tsfile/live/0118_2.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名2" group-title="🦋卫视频道",广东卫视
+http://36.158.75.249:8088/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名2" group-title="🦋卫视频道",广东卫视
+http://111.8.224.6:9999/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名2" group-title="🦋卫视频道",广东卫视
+http://111.8.242.104:8088/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" category="未命名2" group-title="🦋卫视频道",广东卫视
+http://175.10.171.199:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" category="未命名2" group-title="🦋卫视频道",广西卫视
+http://111.8.224.6:9999/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" category="未命名2" group-title="🦋卫视频道",广西卫视
+http://36.158.75.249:8088/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" category="未命名2" group-title="🦋卫视频道",广西卫视
+http://175.10.171.199:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/新疆卫视.png" category="未命名2" group-title="🦋卫视频道",新疆卫视
+http://111.8.224.6:9999/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/新疆卫视.png" category="未命名2" group-title="🦋卫视频道",新疆卫视
+http://36.158.75.249:8088/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://zbds.bnxf.site/data/icon/旅游卫视.png" category="未命名2" group-title="🦋卫视频道",旅游卫视
+http://111.8.224.6:9999/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://zbds.bnxf.site/data/icon/旅游卫视.png" category="未命名2" group-title="🦋卫视频道",旅游卫视
+http://111.8.242.104:8088/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://zbds.bnxf.site/data/icon/旅游卫视.png" category="未命名2" group-title="🦋卫视频道",旅游卫视
+http://36.158.75.249:8088/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名2" group-title="🦋卫视频道",江苏卫视
+http://111.8.242.104:8088/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名2" group-title="🦋卫视频道",江苏卫视
+http://111.8.224.6:9999/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名2" group-title="🦋卫视频道",江苏卫视
+http://36.158.75.249:8088/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" category="未命名2" group-title="🦋卫视频道",江苏卫视
+http://175.10.171.199:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名2" group-title="🦋卫视频道",江西卫视
+http://111.8.242.104:8088/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名2" group-title="🦋卫视频道",江西卫视
+http://111.8.224.6:9999/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名2" group-title="🦋卫视频道",江西卫视
+http://36.158.75.249:8088/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" category="未命名2" group-title="🦋卫视频道",江西卫视
+http://175.10.171.199:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名2" group-title="🦋卫视频道",河北卫视
+http://111.8.224.6:9999/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名2" group-title="🦋卫视频道",河北卫视
+http://36.158.75.249:8088/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名2" group-title="🦋卫视频道",河北卫视
+http://111.8.242.104:8088/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" category="未命名2" group-title="🦋卫视频道",河北卫视
+http://175.10.171.199:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名2" group-title="🦋卫视频道",浙江卫视
+http://36.158.75.249:8088/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名2" group-title="🦋卫视频道",浙江卫视
+http://111.8.242.104:8088/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名2" group-title="🦋卫视频道",浙江卫视
+http://111.8.224.6:9999/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" category="未命名2" group-title="🦋卫视频道",浙江卫视
+http://175.10.171.199:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名2" group-title="🦋卫视频道",深圳卫视
+http://111.8.242.104:8088/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名2" group-title="🦋卫视频道",深圳卫视
+http://111.8.224.6:9999/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名2" group-title="🦋卫视频道",深圳卫视
+http://36.158.75.249:8088/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" category="未命名2" group-title="🦋卫视频道",深圳卫视
+http://175.10.171.199:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名2" group-title="🦋卫视频道",湖北卫视
+http://111.8.242.104:8088/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名2" group-title="🦋卫视频道",湖北卫视
+http://111.8.224.6:9999/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名2" group-title="🦋卫视频道",湖北卫视
+http://36.158.75.249:8088/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" category="未命名2" group-title="🦋卫视频道",湖北卫视
+http://175.10.171.199:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名2" group-title="🦋卫视频道",湖南卫视
+http://111.8.242.104:8088/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名2" group-title="🦋卫视频道",湖南卫视
+http://175.10.171.199:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://zbds.bnxf.site/data/icon/甘肃卫视.png" category="未命名2" group-title="🦋卫视频道",甘肃卫视
+http://111.8.224.6:9999/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 category="未命名2" group-title="🦋卫视频道",福建卫视
+http://36.158.75.249:8088/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/西藏卫视.png" category="未命名2" group-title="🦋卫视频道",西藏卫视
+http://111.8.224.6:9999/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/西藏卫视.png" category="未命名2" group-title="🦋卫视频道",西藏卫视
+http://36.158.75.249:8088/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名2" group-title="🦋卫视频道",辽宁卫视
+http://36.158.75.249:8088/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名2" group-title="🦋卫视频道",辽宁卫视
+http://111.8.242.104:8088/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名2" group-title="🦋卫视频道",辽宁卫视
+http://111.8.224.6:9999/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" category="未命名2" group-title="🦋卫视频道",辽宁卫视
+http://175.10.171.199:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名2" group-title="🦋卫视频道",重庆卫视
+http://36.158.75.249:8088/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名2" group-title="🦋卫视频道",重庆卫视
+http://111.8.224.6:9999/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名2" group-title="🦋卫视频道",重庆卫视
+http://111.8.242.104:8088/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" category="未命名2" group-title="🦋卫视频道",重庆卫视
+http://175.10.171.199:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" category="未命名2" group-title="🦋卫视频道",陕西卫视
+http://36.158.75.249:8088/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" category="未命名2" group-title="🦋卫视频道",陕西卫视
+http://111.8.242.104:8088/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" category="未命名2" group-title="🦋卫视频道",陕西卫视
+http://111.8.224.6:9999/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://zbds.bnxf.site/data/icon/青海卫视.png" category="未命名2" group-title="🦋卫视频道",青海卫视
+http://111.8.224.6:9999/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://zbds.bnxf.site/data/icon/青海卫视.png" category="未命名2" group-title="🦋卫视频道",青海卫视
+http://111.8.242.104:8088/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://zbds.bnxf.site/data/icon/青海卫视.png" category="未命名2" group-title="🦋卫视频道",青海卫视
+http://175.10.171.199:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名2" group-title="🦋卫视频道",黑龙江卫视
+http://111.8.242.104:8088/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名2" group-title="🦋卫视频道",黑龙江卫视
+http://111.8.224.6:9999/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" category="未命名2" group-title="🦋卫视频道",黑龙江卫视
+http://175.10.171.199:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" category="未命名2" group-title="🦋卫视频道",云南卫视
+http://175.10.171.199:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名2" group-title="🦋卫视频道",湖南卫视
+http://36.158.75.249:8088/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" category="未命名2" group-title="🦋卫视频道",湖南卫视
+http://111.8.224.6:9999/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋卫视频道
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://zbds.bnxf.site/data/icon/东方财经.png" category="未命名2" group-title="🦋其他频道",东方财经
+http://111.8.242.104:8088/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://zbds.bnxf.site/data/icon/东方财经.png" category="未命名2" group-title="🦋其他频道",东方财经
+http://36.158.75.249:8088/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/中国天气.png" category="未命名2" group-title="🦋其他频道",中国天气
+http://111.8.242.104:8088/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/珠江.png" category="未命名2" group-title="🦋其他频道",中央气象
+http://36.158.75.249:8088/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="乐游" tvg-logo="https://zbds.bnxf.site/data/icon/乐游.png" category="未命名2" group-title="🦋其他频道",乐游
+http://36.158.75.249:8088/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="乐游" tvg-logo="https://zbds.bnxf.site/data/icon/乐游.png" category="未命名2" group-title="🦋其他频道",乐游
+http://111.8.242.104:8088/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="书画频道" tvg-logo="https://zbds.bnxf.site/data/icon/书画.png" category="未命名2" group-title="🦋其他频道",书画频道
+http://111.8.242.104:8088/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="书画频道" tvg-logo="https://zbds.bnxf.site/data/icon/书画.png" category="未命名2" group-title="🦋其他频道",书画频道
+http://111.8.224.6:9999/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="书画频道" tvg-logo="https://zbds.bnxf.site/data/icon/书画.png" category="未命名2" group-title="🦋其他频道",书画频道
+http://36.158.75.249:8088/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/先锋乒羽.png" category="未命名2" group-title="🦋其他频道",先锋乒羽
+http://111.8.224.6:9999/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/先锋乒羽.png" category="未命名2" group-title="🦋其他频道",先锋乒羽
+http://111.8.242.104:8088/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="全纪实" tvg-logo="https://zbds.bnxf.site/data/icon/全纪实.png" category="未命名2" group-title="🦋其他频道",全纪实
+http://111.8.224.6:9999/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="全纪实" tvg-logo="https://zbds.bnxf.site/data/icon/全纪实.png" category="未命名2" group-title="🦋其他频道",全纪实
+http://111.8.242.104:8088/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",凤凰时政
+http://36.158.75.249:8088/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",动漫剧场
+http://111.8.242.104:8088/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",动漫剧场
+http://111.8.224.6:9999/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",动漫剧场
+http://36.158.75.249:8088/tsfile/live/faacts/1051_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="劲爆体育" tvg-logo="https://zbds.bnxf.site/data/icon/劲爆体育.png" category="未命名2" group-title="🦋其他频道",劲爆体育
+http://36.158.75.249:8088/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="劲爆体育" tvg-logo="https://zbds.bnxf.site/data/icon/劲爆体育.png" category="未命名2" group-title="🦋其他频道",劲爆体育
+http://111.8.242.104:8088/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="劲爆体育" tvg-logo="https://zbds.bnxf.site/data/icon/劲爆体育.png" category="未命名2" group-title="🦋其他频道",劲爆体育
+http://111.8.224.6:9999/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷动画.png" category="未命名2" group-title="🦋其他频道",卡酷动画
+http://111.8.242.104:8088/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷动画.png" category="未命名2" group-title="🦋其他频道",卡酷动画
+http://111.8.224.6:9999/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷动画.png" category="未命名2" group-title="🦋其他频道",卡酷动画
+http://36.158.75.249:8088/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://zbds.bnxf.site/data/icon/卡酷动画.png" category="未命名2" group-title="🦋其他频道",卡酷动画
+http://175.10.171.199:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://zbds.bnxf.site/data/icon/四海钓鱼.png" category="未命名2" group-title="🦋其他频道",四海钓鱼
+http://111.8.224.6:9999/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://zbds.bnxf.site/data/icon/四海钓鱼.png" category="未命名2" group-title="🦋其他频道",四海钓鱼
+http://111.8.242.104:8088/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/戏曲.png" category="未命名2" group-title="🦋其他频道",地方戏曲
+http://111.8.242.104:8088/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",城步综合
+http://36.158.75.249:8088/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",娄底综合
+http://36.158.75.249:8088/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://zbds.bnxf.site/data/icon/山东教育.png" category="未命名2" group-title="🦋其他频道",山东教育
+http://36.158.75.249:8088/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://zbds.bnxf.site/data/icon/山东教育.png" category="未命名2" group-title="🦋其他频道",山东教育
+http://111.8.224.6:9999/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",岳阳综合
+http://36.158.75.249:8088/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",常德综合
+http://36.158.75.249:8088/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",张家界综合
+http://36.158.75.249:8088/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://zbds.bnxf.site/data/icon/快乐垂钓.png" category="未命名2" group-title="🦋其他频道",快乐垂钓
+http://111.8.224.6:9999/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://zbds.bnxf.site/data/icon/快乐垂钓.png" category="未命名2" group-title="🦋其他频道",快乐垂钓
+http://111.8.242.104:8088/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://zbds.bnxf.site/data/icon/快乐垂钓.png" category="未命名2" group-title="🦋其他频道",快乐垂钓
+http://36.158.75.249:8088/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/快乐购.png" category="未命名2" group-title="🦋其他频道",快乐购
+http://111.8.224.6:9999/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/快乐购.png" category="未命名2" group-title="🦋其他频道",快乐购
+http://111.8.242.104:8088/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/快乐购.png" category="未命名2" group-title="🦋其他频道",快乐购高清
+http://175.10.171.199:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",怀化公共
+http://111.8.224.6:9999/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",怀化公共
+http://111.8.242.104:8088/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",怀化综合
+http://111.8.224.6:9999/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",怀化综合
+http://111.8.242.104:8088/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",怀化综合
+http://36.158.75.249:8088/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/戏曲.png" category="未命名2" group-title="🦋其他频道",戏曲频道
+http://36.158.75.249:8088/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",文旅频道
+http://111.8.242.104:8088/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",新宁综合
+http://36.158.75.249:8088/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",新邵综合
+http://36.158.75.249:8088/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",株洲综合
+http://36.158.75.249:8088/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",株洲综合
+http://111.8.242.104:8088/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="欢笑剧场" tvg-logo="https://zbds.bnxf.site/data/icon/欢笑剧场.png" category="未命名2" group-title="🦋其他频道",欢笑剧场
+http://111.8.224.6:9999/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="欢笑剧场" tvg-logo="https://zbds.bnxf.site/data/icon/欢笑剧场.png" category="未命名2" group-title="🦋其他频道",欢笑剧场
+http://111.8.242.104:8088/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="欢笑剧场" tvg-logo="https://zbds.bnxf.site/data/icon/欢笑剧场.png" category="未命名2" group-title="🦋其他频道",欢笑剧场
+http://36.158.75.249:8088/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",武冈时政
+http://36.158.75.249:8088/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",永州综合
+http://36.158.75.249:8088/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/法制天地.png" category="未命名2" group-title="🦋其他频道",法制天地
+http://36.158.75.249:8088/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/法制天地.png" category="未命名2" group-title="🦋其他频道",法制天地
+http://111.8.224.6:9999/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/法制天地.png" category="未命名2" group-title="🦋其他频道",法制天地
+http://111.8.242.104:8088/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",洞口综合
+http://36.158.75.249:8088/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",测试
+http://111.8.224.6:9999/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",测试一
+http://36.158.75.249:8088/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",测试二
+http://36.158.75.249:8088/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://zbds.bnxf.site/data/icon/游戏风云.png" category="未命名2" group-title="🦋其他频道",游戏风云
+http://111.8.242.104:8088/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://zbds.bnxf.site/data/icon/游戏风云.png" category="未命名2" group-title="🦋其他频道",游戏风云
+http://36.158.75.249:8088/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://zbds.bnxf.site/data/icon/游戏风云.png" category="未命名2" group-title="🦋其他频道",游戏风云
+http://111.8.224.6:9999/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" category="未命名2" group-title="🦋其他频道",湖南公共高清
+http://175.10.171.199:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名2" group-title="🦋其他频道",湖南娱乐
+http://111.8.224.6:9999/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名2" group-title="🦋其他频道",湖南娱乐
+http://36.158.75.249:8088/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名2" group-title="🦋其他频道",湖南娱乐
+http://111.8.242.104:8088/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://zbds.bnxf.site/data/icon/湖南娱乐.png" category="未命名2" group-title="🦋其他频道",湖南娱乐
+http://175.10.171.199:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湖南导视
+http://36.158.75.249:8088/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湖南导视
+http://111.8.242.104:8088/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湖南导视
+http://175.10.171.199:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湖南导视
+http://111.8.224.6:9999/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南教育.png" category="未命名2" group-title="🦋其他频道",湖南教育
+http://111.8.224.6:9999/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南教育.png" category="未命名2" group-title="🦋其他频道",湖南教育
+http://111.8.242.104:8088/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南教育.png" category="未命名2" group-title="🦋其他频道",湖南教育
+http://36.158.75.249:8088/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://zbds.bnxf.site/data/icon/湖南爱晚.png" category="未命名2" group-title="🦋其他频道",湖南爱晚
+http://111.8.224.6:9999/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://zbds.bnxf.site/data/icon/湖南爱晚.png" category="未命名2" group-title="🦋其他频道",湖南爱晚
+http://36.158.75.249:8088/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://zbds.bnxf.site/data/icon/湖南爱晚.png" category="未命名2" group-title="🦋其他频道",湖南爱晚
+http://111.8.242.104:8088/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名2" group-title="🦋其他频道",湖南电视剧
+http://111.8.224.6:9999/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名2" group-title="🦋其他频道",湖南电视剧
+http://36.158.75.249:8088/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名2" group-title="🦋其他频道",湖南电视剧
+http://111.8.242.104:8088/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/湖南电视剧.png" category="未命名2" group-title="🦋其他频道",湖南电视剧
+http://175.10.171.199:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名2" group-title="🦋其他频道",湖南经视
+http://111.8.224.6:9999/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名2" group-title="🦋其他频道",湖南经视
+http://111.8.242.104:8088/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名2" group-title="🦋其他频道",湖南经视
+http://36.158.75.249:8088/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" category="未命名2" group-title="🦋其他频道",湖南经视
+http://175.10.171.199:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名2" group-title="🦋其他频道",湖南都市
+http://36.158.75.249:8088/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名2" group-title="🦋其他频道",湖南都市
+http://111.8.224.6:9999/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名2" group-title="🦋其他频道",湖南都市
+http://111.8.242.104:8088/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" category="未命名2" group-title="🦋其他频道",湖南都市高清
+http://175.10.171.199:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湘潭综合
+http://36.158.75.249:8088/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湘西公共
+http://36.158.75.249:8088/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",湘西综合
+http://36.158.75.249:8088/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",溆浦时政
+http://111.8.224.6:9999/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",潇湘电影
+http://111.8.242.104:8088/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",潇湘电影
+http://36.158.75.249:8088/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",潇湘电影
+http://111.8.224.6:9999/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",潇湘电影高清
+http://175.10.171.199:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://zbds.bnxf.site/data/icon/生活时尚.png" category="未命名2" group-title="🦋其他频道",生活时尚
+http://111.8.242.104:8088/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://zbds.bnxf.site/data/icon/生活时尚.png" category="未命名2" group-title="🦋其他频道",生活时尚
+http://111.8.224.6:9999/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://zbds.bnxf.site/data/icon/生活时尚.png" category="未命名2" group-title="🦋其他频道",生活时尚
+http://36.158.75.249:8088/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",花鼓戏
+http://111.8.224.6:9999/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",花鼓戏
+http://111.8.242.104:8088/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/茶频道.png" category="未命名2" group-title="🦋其他频道",茶频道
+http://111.8.224.6:9999/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/茶频道.png" category="未命名2" group-title="🦋其他频道",茶频道
+http://111.8.242.104:8088/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",衡阳公共
+http://36.158.75.249:8088/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",衡阳综合
+http://36.158.75.249:8088/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",邵东综合
+http://36.158.75.249:8088/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",邵阳公共
+http://36.158.75.249:8088/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",邵阳县综合
+http://36.158.75.249:8088/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",邵阳综合
+http://36.158.75.249:8088/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",郴州综合
+http://36.158.75.249:8088/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://zbds.bnxf.site/data/icon/都市剧场.png" category="未命名2" group-title="🦋其他频道",都市剧场
+http://36.158.75.249:8088/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://zbds.bnxf.site/data/icon/都市剧场.png" category="未命名2" group-title="🦋其他频道",都市剧场
+http://111.8.224.6:9999/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://zbds.bnxf.site/data/icon/都市剧场.png" category="未命名2" group-title="🦋其他频道",都市剧场
+http://111.8.242.104:8088/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",重温金典
+http://111.8.242.104:8088/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",重温金典
+http://36.158.75.249:8088/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",重温金典
+http://111.8.224.6:9999/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名2" group-title="🦋其他频道",金鹰卡通
+http://36.158.75.249:8088/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名2" group-title="🦋其他频道",金鹰卡通
+http://111.8.224.6:9999/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名2" group-title="🦋其他频道",金鹰卡通
+http://111.8.242.104:8088/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰卡通.png" category="未命名2" group-title="🦋其他频道",金鹰卡通
+http://175.10.171.199:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://zbds.bnxf.site/data/icon/金鹰纪实.png" category="未命名2" group-title="🦋其他频道",金鹰纪实
+http://175.10.171.199:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="长沙影视" tvg-logo="https://zbds.bnxf.site/data/icon/长沙.png" category="未命名2" group-title="🦋其他频道",长沙影视
+http://111.8.224.6:9999/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="长沙影视" tvg-logo="https://zbds.bnxf.site/data/icon/长沙.png" category="未命名2" group-title="🦋其他频道",长沙影视
+http://111.8.242.104:8088/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="长沙政法" tvg-logo="https://zbds.bnxf.site/data/icon/长沙政法.png" category="未命名2" group-title="🦋其他频道",长沙政法
+http://36.158.75.249:8088/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-name="长沙政法" tvg-logo="https://zbds.bnxf.site/data/icon/长沙政法.png" category="未命名2" group-title="🦋其他频道",长沙政法
+http://111.8.242.104:8088/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 tvg-logo="https://zbds.bnxf.site/data/icon/长沙新闻.png" category="未命名2" group-title="🦋其他频道",长沙新闻
+http://36.158.75.249:8088/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",隆回综合
+http://36.158.75.249:8088/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道
+#EXTINF:-1 category="未命名2" group-title="🦋其他频道",﻿溆浦时政
+http://111.8.242.104:8088/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$🦋其他频道

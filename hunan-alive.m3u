@@ -1,0 +1,117 @@
+#EXTM3U x-tvg-url="https://zbds.bnxf.site/t.xml.gz"
+#EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" group-title="央视",CCTV1综合
+http://110.53.235.13:19901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+# #EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV1.png" group-title="央视",CCTV1综合[备用]
+# http://119.39.9.8:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" group-title="央视",CCTV2财经
+http://110.53.235.13:19901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+# #EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV2.png" group-title="央视",CCTV2财经[备用]
+# http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" group-title="央视",CCTV3综艺
+http://110.53.235.13:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+# #EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV3.png" group-title="央视",CCTV3综艺[备用]
+# http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV4.png" group-title="央视",CCTV4
+http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV5体育" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5.png" group-title="央视",CCTV5体育
+http://119.39.9.8:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV5+.png" group-title="央视",CCTV5+
+http://110.53.235.13:19901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV7.png" group-title="央视",CCTV7
+http://119.39.9.8:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" group-title="央视",CCTV8电视剧
+http://119.39.9.8:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
+# #EXTINF:-1 tvg-name="CCTV8电视剧" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV8.png" group-title="央视",CCTV8电视剧[备用]
+# http://110.53.235.13:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV9纪录" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV9.png" group-title="央视",CCTV9纪录
+http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV10科教" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV10.png" group-title="央视",CCTV10科教
+http://119.39.9.8:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV11戏曲" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV11.png" group-title="央视",CCTV11戏曲
+http://119.39.9.8:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" group-title="央视",CCTV13新闻
+http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+# #EXTINF:-1 tvg-name="CCTV13新闻" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV13.png" group-title="央视",CCTV13新闻[备用]
+# http://110.53.235.13:19901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV14少儿" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV14.png" group-title="央视",CCTV14少儿
+http://119.39.9.8:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV15音乐" tvg-logo="https://zbds.bnxf.site/data/icon/CCTV15.png" group-title="央视",CCTV15音乐
+http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" group-title="卫视",北京卫视
+http://119.39.9.8:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
+# #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://zbds.bnxf.site/data/icon/北京卫视.png" group-title="卫视",北京卫视[备用]
+# http://110.53.235.13:19901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://zbds.bnxf.site/data/icon/安徽卫视.png" group-title="卫视",安徽卫视
+http://119.39.9.8:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" group-title="卫视",江西卫视
+http://110.53.235.13:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+# #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江西卫视.png" group-title="卫视",江西卫视[备用]
+# http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" group-title="卫视",浙江卫视
+http://110.53.235.13:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+# #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/浙江卫视.png" group-title="卫视",浙江卫视[备用]
+# http://119.39.9.8:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" group-title="卫视",深圳卫视
+http://110.53.235.13:19901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+# #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://zbds.bnxf.site/data/icon/深圳卫视.png" group-title="卫视",深圳卫视[备用]
+# http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://zbds.bnxf.site/data/icon/东方卫视.png" group-title="卫视",东方卫视
+http://110.53.235.13:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/云南卫视.png" group-title="卫视",云南卫视
+http://119.39.9.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" group-title="卫视",吉林卫视
+http://119.39.9.8:9901/tsfile/live/0116_2.m3u8?key=txiptv&playlive=0&authid=0
+# #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://zbds.bnxf.site/data/icon/吉林卫视.png" group-title="卫视",吉林卫视[备用]
+# http://119.39.9.8:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://zbds.bnxf.site/data/icon/四川卫视.png" group-title="卫视",四川卫视
+http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://zbds.bnxf.site/data/icon/天津卫视.png" group-title="卫视",天津卫视
+http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山东卫视.png" group-title="卫视",山东卫视
+http://119.39.9.8:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/山西卫视.png" group-title="卫视",山西卫视
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广东卫视.png" group-title="卫视",广东卫视
+http://110.53.235.13:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/广西卫视.png" group-title="卫视",广西卫视
+http://119.39.9.8:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://zbds.bnxf.site/data/icon/江苏卫视.png" group-title="卫视",江苏卫视
+http://119.39.9.8:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河北卫视.png" group-title="卫视",河北卫视
+http://119.39.9.8:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/河南卫视.png" group-title="卫视",河南卫视
+http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖北卫视.png" group-title="卫视",湖北卫视
+http://119.39.9.8:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" group-title="卫视",湖南卫视
+http://119.39.9.8:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
+# #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南卫视.png" group-title="卫视",湖南卫视[备用]
+# http://110.53.235.13:19901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://zbds.bnxf.site/data/icon/甘肃卫视.png" group-title="卫视",甘肃卫视
+http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://zbds.bnxf.site/data/icon/贵州卫视.png" group-title="卫视",贵州卫视
+http://119.39.9.8:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://zbds.bnxf.site/data/icon/辽宁卫视.png" group-title="卫视",辽宁卫视
+http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://zbds.bnxf.site/data/icon/重庆卫视.png" group-title="卫视",重庆卫视
+http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://zbds.bnxf.site/data/icon/陕西卫视.png" group-title="卫视",陕西卫视
+http://119.39.9.8:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://zbds.bnxf.site/data/icon/黑龙江卫视.png" group-title="卫视",黑龙江卫视
+http://119.39.9.8:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="全纪实" tvg-logo="https://zbds.bnxf.site/data/icon/全纪实.png" group-title="其他",全纪实
+http://110.53.235.13:19901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="南县新闻" group-title="其他",南县新闻
+http://110.53.235.13:19901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南公共" tvg-logo="https://zbds.bnxf.site/data/icon/湖南公共.png" group-title="其他",湖南公共
+http://119.39.9.8:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://zbds.bnxf.site/data/icon/湖南经视.png" group-title="其他",湖南经视
+http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南都市" tvg-logo="https://zbds.bnxf.site/data/icon/湖南都市.png" group-title="其他",湖南都市
+http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://zbds.bnxf.site/data/icon/湖南教育.png" group-title="其他",湖南教育
+http://110.53.235.13:19901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="潇湘电影" group-title="其他",潇湘电影
+http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="重温经典" tvg-logo="https://zbds.bnxf.site/data/icon/重温经典.png" group-title="其他",重温经典
+http://110.53.235.13:19901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
